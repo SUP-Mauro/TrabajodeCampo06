@@ -1,0 +1,8 @@
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\bin\Debug\Main.exe.config
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\bin\Debug\Main.exe
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\bin\Debug\Main.pdb
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\obj\Debug\Main.csproj.AssemblyReference.cache
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\obj\Debug\Main.csproj.CoreCompileInputs.cache
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\obj\Debug\Main.exe
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\obj\Debug\Main.pdb
+D:\Trabajo1\TrabajosdeCampo\TrabajodeCampo06\Main\Main\obj\Debug\Main.exe.config
